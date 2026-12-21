@@ -29,6 +29,11 @@ The five-day workshop brought together international and local researchers to es
 
 [Rhodes University - LinkedIn – TART installation in Madagascar](https://www.linkedin.com/posts/a-new-window-on-the-radio-sky-has-opened-ugcPost-7472288889819439105-FsmZ/?utm_source=share&utm_medium=member_desktop&rcm=ACoAACpxacUBsMbgjDvjirXMfI9aQIWW1qzfq-g){:target="_blank" rel="noopener noreferrer"}
 
-### Upcoming Conference:
-Malagasy Astronomy Meeting (MAM2026): 
-We will have the second Malagasy Astronomy Meeting that is scheduled to take place on 16-18 December 2026 at the University of Antananarivo, Madagascar. This will be in celebration of the 10th anniversary of the Malagasy Astronomical Society [MASS](https://web.facebook.com/astrosocietymg/){:target="_blank" rel="noopener noreferrer"} and in preparation for the 2027 IAU General Assembly. Please visit the MAM2026 conference website [MAM2026 conference website](https://astronomymada.github.io/mam-2026/){:target="_blank" rel="noopener noreferrer"} for further details.
+### The Malagasy Astronomy Meeting 2026 (MAM2026):
+We had the second Malagasy Astronomy Meeting on 16-18 December 2026 at the University of Antananarivo, Madagascar. This was a conference particularly in celebration of the 10th anniversary of the Malagasy Astronomical Society [MASS](https://web.facebook.com/astrosocietymg/){:target="_blank" rel="noopener noreferrer"} and in preparation for the 2027 IAU General Assembly. Please visit the MAM2026 conference website [MAM2026 conference website](https://astronomymada.github.io/mam-2026/){:target="_blank" rel="noopener noreferrer"} for further details. Learn more from a few media posts below:
+
+[Les Infos de l'Université d'Antananarivo](https://web.facebook.com/photo/?fbid=1514120900825170&set=pcb.1514121084158485){:target="_blank" rel="noopener noreferrer"}
+
+[The Malagasy Astronomical Society (MASS)](https://web.facebook.com/photo/?fbid=1574220898074578&set=pcb.1574220928074575){:target="_blank" rel="noopener noreferrer"}
+
+[TVM: VAOVAO AN-TSARY 19H30 - 16 DECEMBRE 2026 (@ 37min 50s)](https://web.facebook.com/televizionamalagasy/videos/1982782039795299){:target="_blank" rel="noopener noreferrer"}
